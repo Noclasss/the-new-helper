@@ -2,6 +2,8 @@
 
 A friendly story game that teaches beginners how to use AI, made with older players in mind. You spend a week training Rusty, a tin robot who takes every instruction literally.
 
+**Play:** https://noclasss.github.io/the-new-helper/
+
 ![The start screen, with Rusty the red tin robot waving](screenshot.png)
 
 ## What each day teaches
@@ -16,15 +18,20 @@ A friendly story game that teaches beginners how to use AI, made with older play
 | Saturday | Give an agent a job, the right tools and a limit |
 | Sunday | Write a real prompt and earn a certificate |
 
-It has large text in three sizes, one question at a time, big buttons, and light and dark colors. A read-aloud button appears where the browser has a voice.
+It has large text in three sizes, one question at a time, big buttons, and light and dark colours. A read-aloud button appears where the browser has a voice.
 
-## Play
+## Good to know
 
-Download `index.html` and open it in any modern browser. There is nothing to install.
+- **Nothing to install.** It runs in the browser on a phone, tablet or computer.
+- **Private.** Progress and anything typed stay in the player's own browser.
+- **Sunday's prompt.** Players copy it into the AI helper they like. When the game runs as a Claude artifact, it can also ask Claude directly.
 
-To play from a link, turn on GitHub Pages for this repository (Settings, Pages, deploy from the `main` branch). The game is then at <https://noclasss.github.io/the-new-helper/>.
+## Files
 
-Progress and anything typed stay in the player's own browser. The page loads its fonts from Google Fonts. On Sunday, players copy their prompt into the AI helper they like. When the game runs as a Claude artifact, it can also ask Claude directly.
+| File | What it is |
+| --- | --- |
+| `index.html` | The whole game. GitHub Pages serves this. |
+| `screenshot.png` | The picture on this page. |
 
 ## Change it
 
